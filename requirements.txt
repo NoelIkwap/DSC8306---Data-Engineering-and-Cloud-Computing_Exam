@@ -1,0 +1,11 @@
+# NARO Agricultural Data Platform - Python 3.10 or newer
+pandas>=2.2
+numpy>=1.26
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9      # PostgreSQL driver (not needed if you only use SQLite)
+Flask>=3.0                # REST / sync API
+streamlit>=1.30           # interactive dashboard
+plotly>=5.20              # charts (dashboard and HTML export)
+matplotlib>=3.8           # report figures
+pytest>=8.0               # test suite
+python-docx>=1.1          # only to rebuild the Word report
