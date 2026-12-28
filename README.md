@@ -1,12 +1,10 @@
 # NARO Agricultural Data Platform (simulated cloud environment)
 
-Working prototype for **Question One** of the UCU Data Engineering and Cloud Computing examination: a cloud-style data platform for the
-National Agricultural Research Organisation (NARO), built on the supplied **NARO Agriculture Data Engineering Sample Dataset**
-(Masaka, Mbarara, Mbale, Gulu, Wakiso). All data are synthetic.
+Working prototype for a cloud-style data platform for thenNational Agricultural Research Organisation (NARO), built on the supplied **NARO Agriculture Data Engineering Sample Dataset** (Masaka, Mbarara, Mbale, Gulu, Wakiso). All data are synthetic.
 
 It loads farmers, farms, geospatial attributes, weather, market prices and production into a **PostgreSQL star schema** (SQLite fallback),
 validates and reconciles the data, simulates **offline field collection and synchronisation**, calculates nine indicators, and serves a
-**Streamlit dashboard** and a role-protected **REST API**. The full technical report is `reports/NARO_Technical_Report.docx` (Trebuchet MS 12 pt, 1.5 spacing, justified, Harvard references). Export it to PDF from Word to keep the font.
+**Streamlit dashboard** and a role-protected **REST API**.
 
 **To see the dashboard, read section 3 below.**
 
